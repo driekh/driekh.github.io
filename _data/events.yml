@@ -191,11 +191,18 @@
   place: Rotterdam
   url: https://arminius.stager.co/shop/connectingvoicesconcert2026
   url_label: Tickets bij Arminius
+- date: 2026-12-12
+  time: "20:00"
+  title: "MAZE - Crazy Christmas concert"
+  place: Dorpsplein Zevenhuizen, Nederland
+  url: https://www.facebook.com/events/zevenhuizen-zuid-holland-netherlands/crazy-christmas-zevenhuizen-2026/674277819064216/
+  url_label: "Free entry! Details on Facebook (unfortunately)"
 - date: 2026-12-18
+  time: "20:00"
   title: "MAZE - akoestisch kerstconcert"
   place: Pieterskerk, Utrecht, Nederland
   url: https://pieterskerkconcerten.nl/concerten/maze-akoestisch/
-  url_label: "Pieterskerkconcerten website"
+  url_label: "Tickets op de Pieterskerkconcerten website"
 - date: 2027-02-03
   title: "Whatcha! MAZE theaterconcert" 
   place: Woerden, Nederland
